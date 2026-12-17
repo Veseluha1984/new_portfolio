@@ -498,6 +498,15 @@ svg{display:block}
 .js .rv.hold .gt-bar{transform:scaleY(0);opacity:0}
 .gt-bar em{font-style:normal;font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;
   color:rgba(5,8,12,.75);font-weight:700;white-space:nowrap}
+.gt-col{min-width:0}
+.gt-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.gt-tags .tg{font-family:var(--mono);font-size:.56rem;letter-spacing:.04em;line-height:1;padding:3px 6px;border-radius:4px;
+  border:1px solid var(--line);color:var(--text-2);background:var(--t2);white-space:nowrap}
+.gt-tags .tg-s{border-color:color-mix(in srgb,var(--cyan) 55%,transparent);color:var(--cyan)}
+.gt-tags .tg-o{border-color:color-mix(in srgb,var(--amber) 55%,transparent);color:var(--amber)}
+.gt-tags .tg-l{border-color:color-mix(in srgb,var(--violet) 55%,transparent);color:var(--violet)}
+.legend .lg-tags{display:inline-flex;gap:4px;align-items:center}
+@media (max-width:560px){.gt-tags{padding:0!important;justify-content:flex-start!important}}
 .gt-row--break{padding:.15rem 0}
 .gt-row--break:hover{background:none}
 .gt-row--break .gt-lbl b{font-weight:400;font-size:.78rem;color:var(--text-3)}
@@ -1420,34 +1429,34 @@ td small{display:block;color:var(--text-3);font-size:.76rem}
         </div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Data analytics</b><span>Training · GoIT · CH</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:87.83%;width:10.5%;background:linear-gradient(90deg,var(--cyan),#a8ecf5);transition-delay:1.3s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:87.83%;width:10.5%;background:linear-gradient(90deg,var(--cyan),#a8ecf5);transition-delay:1.3s"></div></div><div class="gt-tags" style="justify-content:flex-end;padding-right:1.67%"><span class="tg tg-s">SQL</span><span class="tg tg-s">Power BI</span><span class="tg tg-s">Tableau</span><span class="tg tg-s">Python</span><span class="tg tg-s">BigQuery</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>PV installation</b><span>Schmocker AG · CH</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:84.04%;width:3.79%;background:var(--green);transition-delay:1.17s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:84.04%;width:3.79%;background:var(--green);transition-delay:1.17s"></div></div><div class="gt-tags" style="justify-content:flex-end;padding-right:12.17%"><span class="tg tg-o">PV installation</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Waste disposal logistics</b><span>Obrist Transport + Recycling · CH</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:80.92%;width:3.12%;background:var(--amber);transition-delay:1.04s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:80.92%;width:3.12%;background:var(--amber);transition-delay:1.04s"></div></div><div class="gt-tags" style="justify-content:flex-end;padding-right:15.96%"><span class="tg tg-o">Routes</span><span class="tg tg-o">own area</span></div></div></div>
 
         <div class="gt-row gt-row--break"><div class="gt-lbl"><b>Relocation Ukraine → Switzerland</b><span>Interruption · 04–06.2022</span></div>
           <div class="gt-track"><div class="gt-bar" style="left:80.21%;transition-delay:.91s"></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Internal control &amp; inventory management</b><span>DIYESA GmbH · UA · four locations · team of over 60</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:70.12%;width:10.79%;background:linear-gradient(90deg,var(--amber),#f7a86a);transition-delay:.78s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:70.12%;width:10.79%;background:linear-gradient(90deg,var(--amber),#f7a86a);transition-delay:.78s"></div></div><div class="gt-tags" style="justify-content:flex-end;padding-right:19.09%"><span class="tg tg-s">SAP MM/CO</span><span class="tg tg-s">Scanner & ERP stocktaking</span><span class="tg tg-o">Stock management</span><span class="tg tg-o">Stocktaking</span><span class="tg tg-o">Markdowns</span><span class="tg tg-s">KPI reporting</span><span class="tg tg-l">4 stores · 60+ staff</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Risk &amp; process analysis</b><span>PrivatBank valuables transport · UA · 40 staff</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:49.29%;width:20.83%;background:linear-gradient(90deg,var(--violet),#b0b4f7);transition-delay:.65s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:49.29%;width:20.83%;background:linear-gradient(90deg,var(--violet),#b0b4f7);transition-delay:.65s"></div></div><div class="gt-tags" style="padding-left:49.29%"><span class="tg tg-o">Route planning</span><span class="tg tg-s">GPS analysis</span><span class="tg tg-o">Risk analysis</span><span class="tg tg-l">9 vehicle crews</span><span class="tg tg-l">Shift operation</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>KPIs &amp; stocktaking</b><span>Kalinovskiy Markt · UA</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:40.96%;width:8.33%;background:var(--amber);transition-delay:.52s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:40.96%;width:8.33%;background:var(--amber);transition-delay:.52s"></div></div><div class="gt-tags" style="padding-left:40.96%"><span class="tg tg-o">Stocktake planning</span><span class="tg tg-o">Goods receipt</span><span class="tg tg-s">KPI reporting</span></div></div></div>
 
         <div class="gt-row gt-row--break"><div class="gt-lbl"><b>Relocation Belarus → Ukraine</b><span>Starting a family · 2012</span></div>
           <div class="gt-track"><div class="gt-bar" style="left:40.42%;transition-delay:.39s"></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Foreman water &amp; sewerage</b><span>Municipal utility Nowogrudok · BY · own section 20 staff</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:16.33%;width:24.62%;background:linear-gradient(90deg,var(--amber),#f7a86a);transition-delay:.26s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:16.33%;width:24.62%;background:linear-gradient(90deg,var(--amber),#f7a86a);transition-delay:.26s"></div></div><div class="gt-tags" style="padding-left:16.33%"><span class="tg tg-o">Deployment & material planning</span><span class="tg tg-l">20 staff</span><span class="tg tg-s">KPIs</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Fitter → installation group lead</b><span>SandySekuritesSystems · BY</span></div>
-          <div class="gt-track"><div class="gt-bar" style="left:12.5%;width:3.83%;background:var(--violet);transition-delay:.13s"></div></div></div>
+          <div class="gt-col"><div class="gt-track"><div class="gt-bar" style="left:12.5%;width:3.83%;background:var(--violet);transition-delay:.13s"></div></div><div class="gt-tags" style="padding-left:12.50%"><span class="tg tg-o">Installation</span><span class="tg tg-l">Team lead</span></div></div></div>
 
         <div class="gt-row"><div class="gt-lbl"><b>Lab assistant · teaching materials</b><span>Agricultural college · BY</span></div>
           <div class="gt-track"><div class="gt-bar" style="left:1.75%;width:10.75%;background:var(--green);transition-delay:0s"></div></div></div>
@@ -1457,6 +1466,7 @@ td small{display:block;color:var(--text-3);font-size:.76rem}
         <span><i style="background:var(--amber)"></i>Operations &amp; retail</span>
         <span><i style="background:var(--violet)"></i>Banking &amp; risk analysis</span>
         <span><i style="background:var(--green)"></i>Engineering &amp; education</span>
+        <span class="lg-tags">Chips: <b style="color:var(--cyan)">systems</b> · <b style="color:var(--amber)">tasks</b> · <b style="color:var(--violet)">leadership</b></span>
       </div>
     </section>
 
